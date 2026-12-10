@@ -1,3 +1,6 @@
 x64/
 .vs/
 Schwarmintelligenz/x64/
+
+# Claude Code lokale Einstellungen
+.claude/settings.local.json
